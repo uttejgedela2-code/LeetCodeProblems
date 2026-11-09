@@ -8,9 +8,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0704-binary-search) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0704-binary-search) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 <!---LeetCode Topics End-->
