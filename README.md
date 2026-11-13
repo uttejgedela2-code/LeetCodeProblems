@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0704-binary-search) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -27,4 +28,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
+## Two Pointers
+|  |
+| ------- |
+| [0027-remove-element](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0027-remove-element) |
 <!---LeetCode Topics End-->
