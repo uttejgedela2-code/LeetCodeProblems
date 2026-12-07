@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Sliding Window
 |  |
 | ------- |
@@ -41,8 +42,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0682-baseball-game) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Simulation
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0682-baseball-game) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 <!---LeetCode Topics End-->
