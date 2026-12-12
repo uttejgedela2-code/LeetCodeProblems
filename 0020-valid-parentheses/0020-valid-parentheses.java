@@ -24,10 +24,7 @@ class Solution {
                 }
             }
             
-        }
-        
-           
-              
+        }  
                 if(!st.isEmpty()){
                     valid=false;
                     
