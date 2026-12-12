@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0020-valid-parentheses) |
+| [0225-implement-stack-using-queues](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0225-implement-stack-using-queues) |
 | [0682-baseball-game](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0682-baseball-game) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Simulation
@@ -54,4 +55,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0020-valid-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
