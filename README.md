@@ -78,4 +78,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/0002-add-two-numbers) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/uttejgedela2-code/LeetCodeProblems/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
